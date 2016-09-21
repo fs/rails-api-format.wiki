@@ -1,5 +1,3 @@
-# REST API Design
-
 ## Versioning
 
 Version number must be present in the URL, e.g.:
