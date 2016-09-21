@@ -1,3 +1,23 @@
+* [[Versioning|REST-API-Design#versioning]]
+* [[Document structure|REST-API-Design#document-structure]]
+    * [[Root element|REST-API-Design#root-element]]
+    * [[Individual resource representations|REST-API-Design#individual-resource-representations]]
+    * [[Resource collection representations|REST-API-Design#resource-collection-representations]]
+    * [[Resource foreign keys|REST-API-Design#resource-foreign-keys]]
+    * [[Resource date&time format|REST-API-Design#resource-datetime-format]]
+    * [[Resource relationships|REST-API-Design#resource-relationships]]
+    * [[Errors|REST-API-Design#errors]]
+* [[Fetching Resources|REST-API-Design#fetching-resources]]
+    * [[Fetch collection of resources|REST-API-Design#fetch-collection-of-resources]]
+    * [[Fetch single resource|REST-API-Design#fetch-single-resource]]
+    * [[Pagination|REST-API-Design#pagination]]
+* [[Creating resource|REST-API-Design#creating-resource]]
+    * [[Response|REST-API-Design#response-1]]
+* [[Updating resource|REST-API-Design#updating-resource]]
+    * [[Response|REST-API-Design#response-2]]
+* [[Deleting resources|REST-API-Design#deleting-resources]]
+    * [[Response|REST-API-Design#response-3]]
+
 ## Versioning
 
 Version number must be present in the URL, e.g.:
