@@ -198,17 +198,23 @@ Resource, or collection of resources, can be fetched by sending a GET request to
 
 ### Fetch collection of resources
 
-`GET /v1/posts`
+```
+GET /v1/posts
+```
 
 ### Fetch single resource
 
-`GET /v1/posts/1`
+```
+GET /v1/posts/1
+```
 
 ### Pagination
 
 Collection of resources could be paginated according to specific page and per_page parameters in the query string:
 
-`GET /v1/posts?per_page=2&page=1`
+```
+GET /v1/posts?per_page=2&page=1
+```
 
 #### Response
 
@@ -308,7 +314,9 @@ HTTP/1.1 200 Success
 
 Resource can be deleted by making a DELETE request to the resource's URL:
 
-`DELETE /v1/photos/1`
+```
+DELETE /v1/photos/1
+```
 
 ### Response
 
